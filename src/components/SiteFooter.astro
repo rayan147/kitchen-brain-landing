@@ -54,7 +54,7 @@ const year = 2026;
 				))}
 			</nav>
 		</div>
-		<div class="site-footer__bottom"><p>© {year} {site.name}. All rights reserved.</p></div>
+		<div class="site-footer__bottom"><p>© {year} {site.name}. All rights reserved.</p><p class="site-footer__legal"><a href="/terms">Terms of use</a> · <a href="/privacy">Privacy policy</a></p></div>
 	</div>
 </footer>
 
@@ -76,6 +76,8 @@ const year = 2026;
 	.site-footer__link:hover, .site-footer__contact-link:hover, .site-footer__tour:hover { color: var(--color-green-deep); text-decoration: underline; text-underline-offset: 4px; }
 	.site-footer__contact-link { gap: .85rem; }
 	.site-footer__contact-link svg { flex: none; width: 1.4rem; height: 1.4rem; }
+	.site-footer__legal { margin-top: 0.5rem; }
+	.site-footer__legal a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; display: inline-block; padding-block: 0.75rem; }
 	.site-footer__bottom { margin-top: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--color-ticket-rule); padding-top: 1.5rem; color: var(--color-ink-soft); font-size: var(--text-body-sm); }
 	@media (min-width: 40rem) { .site-footer__nav { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 	@media (min-width: 64rem) { .site-footer__main { grid-template-columns: minmax(15rem, 1.5fr) minmax(0, 4fr); } .site-footer__nav { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; } }

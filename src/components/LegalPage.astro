@@ -1,0 +1,33 @@
+---
+// story: docs/stories/interim-legal-pages.story.md
+// Considered Template Method; not used because the two legal pages share one
+// fixed frame (title, effective date, prose) and differ only in their text.
+import Base from '../layouts/Base.astro';
+
+type Props = { title: string; description: string; path: string; effective: string };
+const { title, description, path, effective } = Astro.props;
+---
+
+<Base title={`${title} | CostCook`} description={description} path={path}>
+	<div class="legal">
+		<article class="legal__body">
+			<h1 class="legal__title">{title}</h1>
+			<p class="legal__effective">Effective {effective}</p>
+			<slot />
+		</article>
+	</div>
+</Base>
+
+<style>
+	.legal { padding: clamp(3rem, 6vw, 5rem) var(--gutter-right) clamp(4rem, 8vw, 6rem) var(--gutter-left); }
+	.legal__body { max-width: 68ch; margin-inline: auto; color: var(--color-ink); font-size: var(--text-body-lg); line-height: 1.65; }
+	.legal__title { font-family: var(--font-display); font-size: var(--text-display); line-height: var(--text-display--line-height); letter-spacing: var(--text-display--letter-spacing); font-weight: 600; text-wrap: balance; }
+	.legal__effective { margin-top: 0.75rem; color: var(--color-ink-soft); font-size: var(--text-body); }
+	.legal__body :global(h2) { margin-top: 2.5rem; font-family: var(--font-display); font-size: var(--text-record); line-height: 1.25; font-weight: 600; }
+	.legal__body :global(p), .legal__body :global(ul) { margin-top: 1rem; }
+	.legal__body :global(ul) { padding-left: 1.25rem; list-style: disc; }
+	.legal__body :global(li + li) { margin-top: 0.5rem; }
+	.legal__body :global(a) { color: var(--color-green-deep); text-decoration: underline; text-underline-offset: 0.15em; }
+	.legal__body :global(a:focus-visible) { outline: 2px solid var(--color-green); outline-offset: 2px; border-radius: 2px; }
+	.legal__body :global(strong) { font-weight: 600; }
+</style>

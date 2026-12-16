@@ -1,0 +1,70 @@
+---
+// story: docs/stories/interim-legal-pages.story.md
+// Interim policy (owner ruling 2026-12-16): states only what CostCook does
+// today. The full counsel-reviewed policy lives in kitchen-brain
+// docs/legal/drafts/ and replaces this page when it is approved.
+import LegalPage from '../components/LegalPage.astro';
+---
+
+<LegalPage
+	title="Privacy policy"
+	description="What CostCook collects, who handles it, and how to get it deleted."
+	path="/privacy"
+	effective="December 16, 2026"
+>
+	<p>Short version: the recipes, costs, orders and client records you put in CostCook are yours. We use them to run CostCook for you. We do not sell them, and we do not use them to train AI models.</p>
+
+	<h2>Who we are</h2>
+	<p>CostCook LLC, a New Jersey limited liability company, runs costcook.io and the app at app.costcook.io. Mailing address: 4307 Bodak Drive, Sayreville, NJ 08872. Questions about your data go to <a href="mailto:rayan@costcook.io">rayan@costcook.io</a>.</p>
+
+	<h2>What we collect</h2>
+	<ul>
+		<li><strong>Your account.</strong> Your name, email, business name and the details in your business profile, plus your team members and their roles.</li>
+		<li><strong>What you enter.</strong> Ingredients, recipes, costs, menus, orders, purchases, invoices, inventory counts, supplier and client contacts, notes and the files you upload. Some of this is about your clients, suppliers and staff. You decide what goes in.</li>
+		<li><strong>Billing.</strong> Stripe takes and stores your card. We keep the Stripe customer and subscription IDs, your plan and its status. We never see or store your full card number.</li>
+		<li><strong>Usage and logs.</strong> Server logs (IP address, browser, page, time) and which screens and actions get used, so we can keep CostCook running and fix what breaks.</li>
+		<li><strong>Sign-in.</strong> A cookie that keeps you signed in. Sign-in is by email link, so we store no passwords.</li>
+	</ul>
+
+	<h2>Connected apps: QuickBooks, Square and signing</h2>
+	<p>These run only after an owner connects them, and an owner can disconnect any of them at any time from Settings.</p>
+	<ul>
+		<li><strong>QuickBooks Online.</strong> When you connect QuickBooks, CostCook reads your chart of accounts, your vendors and the payment status of the bills it sent. It writes a bill to QuickBooks only when you send a checked supplier invoice, and it creates a vendor only when you press the button to create one. It never creates or changes accounts. The sign-in Intuit gives us is stored encrypted. QuickBooks data is used only to do those jobs for you. It is never sold, never shared with anyone else and never used to train AI models.</li>
+		<li><strong>Square.</strong> When you connect Square, CostCook reads your locations, catalog and completed sales, and updates catalog items only when you ask it to. The sign-in is stored encrypted.</li>
+		<li><strong>Agreements.</strong> When you send an agreement for signature, the signer's name and email go to DocuSeal, which runs the signing session and keeps its own audit record. CostCook keeps the signed copy for you.</li>
+	</ul>
+	<p>When you disconnect QuickBooks or Square, CostCook asks Intuit or Square to cancel its access and stops reading from your account.</p>
+
+	<h2>How we use it</h2>
+	<p>To run CostCook for you: sign you in, keep your kitchen's records apart from every other kitchen's, work out costs and lists, send what you ask us to send, bill you, keep CostCook secure, answer your questions and fix problems. We send service emails, such as sign-in links and notices about your account.</p>
+
+	<h2>Who else handles it</h2>
+	<p>We share data only with the companies that run parts of CostCook for us, with the apps you connect, with people you send something to, and where the law requires it. These are the companies:</p>
+	<ul>
+		<li>Amazon Web Services: hosting, file storage and encryption keys (United States)</li>
+		<li>Turso: the database (United States)</li>
+		<li>Vercel: this website (United States)</li>
+		<li>Stripe: billing and payments</li>
+		<li>Resend: sending email</li>
+		<li>DocuSeal: electronic signatures</li>
+		<li>Anthropic and Google: AI features, such as the assistant and reading an invoice you upload. What you send goes to them only to produce that answer.</li>
+		<li>PostHog: product usage analytics</li>
+		<li>Intuit (QuickBooks) and Block (Square): only if you connect them</li>
+	</ul>
+	<p>We do not sell personal data, and we do not share it for advertising.</p>
+
+	<h2>How long we keep it</h2>
+	<p>We keep your data while your account is open. To have your account and its data deleted, email <a href="mailto:rayan@costcook.io">rayan@costcook.io</a>. We will delete it, except records the law requires us to keep, such as billing records and signed agreements, and tell you when it is done. You can ask for a copy of your data before that.</p>
+
+	<h2>How we protect it</h2>
+	<p>All connections use encryption in transit. Signed agreements, uploaded files and backups are encrypted at rest. Sign-ins for connected apps are encrypted with keys kept apart from the data. Every read and write is limited to one kitchen, so a member of another kitchen cannot see yours.</p>
+
+	<h2>Your choices</h2>
+	<p>You can see and change your records in the app at any time. You can ask us what we hold about you, ask us to correct it, or ask us to delete it, by emailing <a href="mailto:rayan@costcook.io">rayan@costcook.io</a>. If you are a client of a kitchen that uses CostCook, ask that kitchen first: they control your records, and we will help them answer you.</p>
+
+	<h2>Children</h2>
+	<p>CostCook is for businesses. It is not meant for anyone under 18, and we do not knowingly collect data from children.</p>
+
+	<h2>Changes</h2>
+	<p>This is a short policy while our full one is reviewed by a lawyer. When we change it, we will post the new version here with its date, and email account owners before a change that affects how their data is used.</p>
+</LegalPage>
